@@ -1,5 +1,5 @@
 # Background
-* Phononic crystal is a kind of 
+* Phononic crystal: 
 
 
 # inverse problem
