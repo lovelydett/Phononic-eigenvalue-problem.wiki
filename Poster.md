@@ -20,9 +20,16 @@
 * CNN can naturally represent tensors in physical problems
 
 # Block 2
+## Forward Problem
+* Goal: Construct and train a CNN architecture which gives e, given a certain material M(E,ρ,v) and  wave number Q(Q1,Q2)
+
 ## Input and output data
-* Each Input [128*128*5]: One 128*128 gridded domain, 5-vector on each point representing E,ρ,v,Q1,Q2
-* Each output 
-# inverse problem
+* Input [128,128,5]: One 128*128 grid domain, one 5-vector on each point in domain representing E,ρ,v,Q1,Q2
+* Output [50,1]: One 50-vector for 50 eigenvalues
+* One input designates one specific combination of material and wave number.
+* 
+
+# Block 3
+## inverse problem
 在inverse problem中，我们致力于通过神经网络来解决Phononics Crystal的eigenvalue problem的逆运算。
 原公式为【】，通过正向网络可以得到，y=f(x)，现在我们希望通过神经网络训练出一个模型，将原正向的输出，作为现在的输入，原输入作为现在的输出，找到一个对应的映射关系————x=g(y)，其中，输入y是一个维度为50的特征值向量，输出x是一个二维平面（128*128）上的每个点的5个物理参数（杨氏模量，泊松系数，以及材料密度）。
