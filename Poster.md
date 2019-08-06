@@ -22,7 +22,7 @@
 
 # Block 2
 ## Forward Problem
-* Goal: Construct and train a CNN architecture which gives e, given a certain material M(E,ρ,v) and  wave number Q(Q1,Q2)
+* Goal: For the PhC problem, construct and train a CNN architecture which gives e, given a certain material M(E,ρ,v) and  wave number Q(Q1,Q2)
 
 ## Input and output data
 * Input [128,128,5]: One 128*128 grid domain, one 5-vector on each point in domain representing E,ρ,v,Q1,Q2
