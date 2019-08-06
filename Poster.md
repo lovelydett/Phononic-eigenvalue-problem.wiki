@@ -8,10 +8,11 @@
 
 ## What is CNN(或者其他题目？)
 * CNN: Convolutional Neuron Network
-* CNN含有卷积层，卷积层中有核，核可以提取不同层次的特征
-* CNN含有池化层：缩减模型的大小，提高计算速度，同时提高所提取特征的鲁棒性（保证提取到特定特征的可信度高）
-* CNN适合用于处理图片，识别图片pattern等任务
-* CNN样例图
+* Convolutional layers involved: Kernels can capture highly non-linear features in different hierachies
+* Maxpool layers involved: Model size Reduced, processing speeded up, models more robust 
+* Suitable for pattern recognization, widely applied in image processing
+* Input of Phc can be interpreted as 5-channel "images"
+* CNN 样例图
 
 ## Why CNN is used
 * Traditional methods: Invloves PDE solving and complicated process
