@@ -32,7 +32,7 @@
 * 标准化公式 (x-x拔)/(xmax-xmin)
 
 ## CNN architecture
-*放图
+* 放图
 
 ## Result
 * 
