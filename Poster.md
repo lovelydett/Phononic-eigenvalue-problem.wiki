@@ -27,6 +27,14 @@
 * Input [128,128,5]: One 128*128 grid domain, one 5-vector on each point in domain representing E,ρ,v,Q1,Q2
 * Output [50,1]: One 50-vector for 50 eigenvalues
 * One input designates one specific combination of material and wave number.
+* One output corresponds to the eigenvalues given one specific M and Q combination.
+* All data normed by:
+* 标准化公式 (x-x拔)/(xmax-xmin)
+
+## CNN architecture
+*放图
+
+## Result
 * 
 
 # Block 3
