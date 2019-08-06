@@ -8,8 +8,8 @@
 
 ## What is CNN(或者其他题目？)
 * CNN: Convolutional Neuron Network
-* Convolutional layers involved: Kernels can capture highly non-linear features in different hierachies
-* Maxpool layers involved: Model size Reduced, processing speeded up, models more robust 
+* Convolutional layers involved: Kernels capable of capturing highly non-linear features in different hierachies
+* Maxpool layers involved: Dimension Reduced without losing important information, processing speeded up, models more robust
 * CNN 样例图
 
 ## Why CNN is used
@@ -33,10 +33,13 @@
 * 标准化公式 (x-x拔)/(xmax-xmin)
 
 ## CNN architecture
+* Input[128,128,5]→Conv2d(Relu)→Maxpool→Conv2d(Relu)→Maxpool→Conv2d(Relu)→Maxpool→Dense(Relu)→Dense(Linear)→Ouput[50,1]
 * 放图
 
 ## Result
-* 
+* CNN is trained upon datasets with increasing numbers of training and validation data. A series of models acquired and tested by a size=22 test dataset.
+* As the number of training data goes on, the MAE performance of prediction in test set is below
+* 训练数量 图
 
 # Block 3
 ## inverse problem
